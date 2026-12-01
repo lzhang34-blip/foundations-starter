@@ -2,17 +2,17 @@
 
 # Find amount of heating at Smith College met by natural gas boilers
 # Import Smith heating dataset; this dataset is for "anyone with the link can view", so pandas can be used. If pandas isn't installed, run pip install pandas in terminal first.
+# Locate value for max heating
 # If num <= 0.80max heating, and max heating = 17405.13823 kW, print(0)
 # If num > 0.80max heating, and max heating = 17405.13823 kW, heating met by natural gas boilers = boiler_heat = num - 0.80max heating, print(boiler_heat)
-# Figure out that for loop is more appropriate than while loop since each element in dataset is inspected; realize when print(), return, and break should be used
 
 import pandas as pd
 
 # Googled how to import Google sheets data to Python
 
-# Look at Google sheet itself since url isn't working
+# Look at Google sheet itself since importing data isn't working
 
-# Use while instead of for loop
+# Use while instead of for loop since importing data isn't working
 
 def boiler_heat():
     while True:

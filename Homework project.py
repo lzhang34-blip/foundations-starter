@@ -2,8 +2,6 @@
 
 # User inputs numbers for a, b, and c to get a result for the quadratic formula function
 
-# Make and complete read_three_floats, compute_quadratic, print_fancy, and def main() functions
-
 import math
 
 # Task 1.1:
