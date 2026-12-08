@@ -1,5 +1,3 @@
-# A working draft of the homework’s core task
-
 # User inputs numbers for a, b, and c to get a result for the quadratic formula function
 
 import math
@@ -43,22 +41,22 @@ def print_fancy(x, y, z, xyz_quadratic):
 def main ():
     # ADD a Docstring for this function
     # Task 1.2:
-    #  Add one line below to call read_two_ints (note that it returns two values)
+    #  Add one line below to call read_three_floats (note that it returns three values)
     #  the call should provide no arguments
-    #  store the returned values into two variables: x and y
+    #  store the returned values into three variables: a, b, c
 
     a, b, c = read_three_floats()
 
     # Task 2.2:
-    #  Add one line below to call multadd (note that it returns one value)
-    #  the call should provide the arguments x, and y you obtained above;
-    #  store the returned value in a variable called xy_multadd
+    #  Add one line below to call quadratic (note that it returns two values)
+    #  the call should provide the arguments a, b, and c you obtained above;
+    #  store the returned value in a variable called abc_quadratic
 
     abc_quadratic = compute_quadratic(a, b, c)
 
     # Task 3.2:
     #  Complete The line below to call print_fancy
-    #  the call should provide the arguments x, y, and xy_multadd you obtained above;
+    #  the call should provide the arguments a, b, c, and abc_quadratic you obtained above;
 
     print_fancy(a, b, c, abc_quadratic)
 

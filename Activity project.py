@@ -1,5 +1,3 @@
-# A first version of the activity’s main exercise. Include a brief outline of how the instructor will run the activity.
-
 # Find amount of heating at Smith College met by natural gas boilers
 # Import Smith heating dataset; this dataset is for "anyone with the link can view", so pandas can be used. If pandas isn't installed, run pip install pandas in terminal first.
 # Locate value for max heating
