@@ -1,3 +1,10 @@
+# ------------------------------------------------------
+#        Name: 
+#       Peers: 
+#  References: 
+# ------------------------------------------------------
+
+
 # Task 1.1:
 #  Complete the function "read_three_floats" below:
 def read_three_floats():
