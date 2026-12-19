@@ -13,7 +13,11 @@ import math
 # Task 1.1:
 #  Complete the function "read_three_floats" below:
 def read_three_floats():
-    # ADD a Docstring for this function
+    """Considers user inputs a,b,c
+
+    Returns:
+        float: x,y,z
+    """
     # the return shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
     x = float(input("give me a: "))
@@ -25,7 +29,11 @@ def read_three_floats():
 # Task 2.1:
 #  Complete the function "compute_quadratic" below:
 def compute_quadratic(x, y, z):
-    # ADD a Docstring for this function
+    """Calculate root1, root2 of the quadratic formula
+
+    Returns:
+        float: root1, root2
+    """
     # the pass shown below is a placeholder to make sure this runs
     # error for negative sq_root
     # TODO: complete the function instead of the line shown below
@@ -37,7 +45,8 @@ def compute_quadratic(x, y, z):
 # Task 3.1:
 #  Complete the function "print_fancy" below:
 def print_fancy(x, y, z, xyz_quadratic):
-    # ADD a Docstring for this function
+    """Organizes user inputs and results in a fancy format
+    """
     # the pass shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
     print("****************")
@@ -50,7 +59,8 @@ def print_fancy(x, y, z, xyz_quadratic):
 # based on hw02 code, ValueError appears if there are complex solutions     
     
 def main ():
-    # ADD a Docstring for this function
+    """Keeps variables local, not global
+    """
     # Task 1.2:
     #  Add one line below to call read_three_floats (note that it returns three values)
     #  the call should provide no arguments
